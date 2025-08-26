@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home-Payoo - Mobile Bank</title>
+
+    <!-- Daisy UI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+    <!-- TailWind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles/style.init.css">
+
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="font-uotfit mx-auto">
+    <main class="max-w-lg mx-auto">
+        <!-- nev starts -->
+        <div class="bg-white rounded-b-xl relative">
+            <div class="border-b-2 border-[#08080820] min-h-[50px] flex justify-between items-center p-4">
+                <div class="flex items-center">
+                    <img src="./assets/Group.png" class="h-[50px]" alt="">
+                    <div class="pl-0.5">
+                        <h2 class="font-extrabold text-[#080808]">$<span id="current-balance">45000</span></h2>
+                        <p class="text-[0.8rem] text-[#08080880]">Available Balance</p>
+                    </div>
+                </div>
+                <div>
+                    <button
+                        class="btn text-[0.875rem] text-[#08080860] border-2 border-[#08080830] rounded-[8px] bg-transparent">
+                        <i class="fa-solid fa-arrow-right-from-bracket rotate-180 pl-2 text-[#08080890]"></i>Log
+                        Out</button>
+                </div>
+            </div>
+            <!-- nav ends -->
+            <!-- hero starts -->
+            <div class="px-6 pt-8">
+                <h1 class="font-bold text-[1.5rem] text-[#080808]">🔥 Welcome to Payooo!</h1>
+                <p class="text-[#08080850] text-[1rem] max-w-sm">Enjoy easy and convenient financial services with us.
+                    Cashout
+                    charge is low
+                    and</p>
+            </div>
+            <!-- hero ends -->
+            <!-- main/functionality/cards starts -->
+            <div class="grid grid-cols-3 gap-4 p-6">
+                <!-- add money card -->
+                <div id="add-money-card" class="cards border-2 border-[#08080820] rounded-xl py-5 cursor-pointer">
+                    <img src="./assets/wallet1.png" class="mx-auto" alt="">
+                    <p class="text-center text-[0.875rem] text-[#08080890] mt-2">Add Money</p>
+                </div>
+                <!-- cash out card -->
+                <div id="cash-out-card" class="cards border-2 border-[#08080820] rounded-xl py-5 cursor-pointer">
+                    <img src="./assets/send1.png" class="mx-auto" alt="">
+                    <p class="text-center text-[0.875rem] text-[#08080890] mt-2">Cash Out</p>
+                </div>
+                <!-- send money card -->
+                <div id="send-money-card" class="cards border-2 border-[#08080820] rounded-xl py-5 cursor-pointer">
+                    <img src="./assets/money1.png" class="mx-auto" alt="">
+                    <p class="text-center text-[0.875rem] text-[#08080890] mt-2">Send Money</p>
+                </div>
+                <!-- pay bill card -->
+                <div id="pay-bill-card" class="cards border-2 border-[#08080820] rounded-xl py-5 cursor-pointer">
+                    <img src="./assets/purse1.png" class="mx-auto" alt="">
+                    <p class="text-center text-[0.875rem] text-[#08080890] mt-2">Pay Bill</p>
+                </div>
+                <!-- get bonus card -->
+                <div id="get-bonus-card" class="cards border-2 border-[#08080820] rounded-xl py-5 cursor-pointer">
+                    <img src="./assets/bonus1.png" class="mx-auto" alt="">
+                    <p class="text-center text-[0.875rem] text-[#08080890] mt-2">Get Bonus</p>
+                </div>
+                <!-- transaction card -->
+                <div id="transactions-card" class="cards border-2 border-[#08080820] rounded-xl py-5 cursor-pointer">
+                    <img src="./assets/transaction1.png" class="mx-auto" alt="">
+                    <p class="text-center text-[0.875rem] text-[#08080890] mt-2">Transactions</p>
+                </div>
+            </div>
+            <!-- main/functionality/cards ends -->
+        </div>
+        <!-- latest payments starts -->
+        <!-- <div id="transactions" class=" px-6 py-3 form-items">
+            <div class="flex justify-between items-center">
+                <h2 id="transaction-title" class="font-semibold text-[1.123rem] text-[#080808] mb-2">Latest Payment</h2>
+                <p class="text-[0.875rem] text-[#08080870] cursor-pointer">View All</p>
+            </div>
+            <div class="flex justify-between items-center bg-white px-4 py-3 mt-3 rounded-xl border-2 border-[#08080830]">
+                <div class="flex items-center">
+                    <div class="bg-[#F4F5F7] p-3 rounded-full mr-3">
+                        <img src="./assets/send1.png" alt="">
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-[#08080895] text-[1rem] cursor-pointer">Gas Bill</h3>
+                        <p class="text-[#08080860] text-[0.75rem]">Today 01:44 AM</p>
+                    </div>
+                </div>
+                <div class="text-[#08080870] cursor-pointer">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </div>
+            </div>
+        </div> -->
+        <!-- latest payments ends -->
+        <!-- forms starts -->
+        <div id="forms">
+            <!-- add money starts -->
+            <div id="add-money-form" class=" px-6 py-3 hidden form-items">
+                <h2 class="font-semibold text-[1.123rem] text-[#080808] mb-2">Add Money</h2>
+                <form class="bg-[#fff] p-8 rounded-2xl">
+                    <fieldset class="fieldset">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Select A Bank</legend>
+                        <select id="banks" class="select w-full text-[#08080890] bg-[#F4F5F7] rounded-full border-none">
+                            <option selected>Select</option>
+                            <option>Dutch Bangla Bank ltd</option>
+                            <option>Islami Bank Bangladesh PLC</option>
+                            <option>National Bank ltd</option>
+                            <option>AB Bank ltd</option>
+                        </select>
+                    </fieldset>
+                    <fieldset class="fieldset">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Bank Account Number</legend>
+                        <input id="user-bank-account-number" type="text"
+                            class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Enter 11 digit bank account number" />
+                    </fieldset>
+                    <fieldset class="fieldset mt-2">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Amount to Add</legend>
+                        <input id="amount-to-add" type="text" class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Amount to Add" />
+                    </fieldset>
+                    <fieldset class="fieldset mt-2">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Pin Number</legend>
+                        <input id="pin-number" type="text" class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Enter 4 digit pin number" />
+                    </fieldset>
+                    <button id="add-money-btn" class="btn bg-[#0874F2] text-[#fff] w-full mt-8 rounded-full">Add
+                        Money</button>
+                </form>
+            </div>
+            <!-- add money ends -->
+            <!-- cash out starts -->
+            <div id="cash-out-form" class=" px-6 py-3 hidden form-items">
+                <h2 class="font-semibold text-[1.123rem] text-[#080808] mb-2">Cash Out</h2>
+                <form class="bg-[#fff] p-8 rounded-2xl">
+
+                    <fieldset class="fieldset">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Agent Number</legend>
+                        <input id="agent-number" type="text" class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Enter 11 digit agent number" />
+                    </fieldset>
+                    <fieldset class="fieldset mt-2">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Amount to Withdraw</legend>
+                        <input id="amount-to-withdraw" type="text"
+                            class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Enter amount to withdraw" />
+                    </fieldset>
+                    <fieldset class="fieldset mt-2">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Pin Number</legend>
+                        <input id="pin-number-for-withdraw" type="text"
+                            class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Enter 4 digit pin number" />
+                    </fieldset>
+                    <button id="cash-out-btn" class="btn bg-[#0874F2] text-[#fff] w-full mt-8 rounded-full">Withdraw
+                        Money</button>
+                </form>
+            </div>
+            <!-- cash out ends -->
+            <!-- transfer starts -->
+            <div id="send-form" class=" px-6 py-3 hidden form-items">
+                <h2 class="font-semibold text-[1.123rem] text-[#080808] mb-2">Send Money</h2>
+                <form class="bg-[#fff] p-8 rounded-2xl">
+
+                    <fieldset class="fieldset">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">User Account Number</legend>
+                        <input id="user-account-number" type="text"
+                            class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Enter 11 digit number" />
+                    </fieldset>
+                    <fieldset class="fieldset mt-2">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Amount</legend>
+                        <input id="amount-to-send" type="text"
+                            class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Enter amount to transfer" />
+                    </fieldset>
+                    <fieldset class="fieldset mt-2">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Pin Number</legend>
+                        <input id="pin-number-for-send" type="text"
+                            class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Enter 4 digit pin number" />
+                    </fieldset>
+                    <button id="send-btn" class="btn bg-[#0874F2] text-[#fff] w-full mt-8 rounded-full">Send
+                        Now</button>
+                </form>
+            </div>
+            <!-- transfer ends -->
+            <!-- pay bill starts -->
+            <div id="pay-bill-form" class=" px-6 py-3 hidden form-items">
+                <h2 class="font-semibold text-[1.123rem] text-[#080808] mb-2">Pay Bill</h2>
+                <form class="bg-[#fff] p-8 rounded-2xl">
+                    <fieldset class="fieldset">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Select To Pay</legend>
+                        <select id="pay-bills"
+                            class="select w-full text-[#08080890] bg-[#F4F5F7] rounded-full border-none">
+                            <option selected>Select</option>
+                            <option>Tv</option>
+                            <option>Internet</option>
+                            <option>Water</option>
+                            <option>Electricity</option>
+                            <option>Gas</option>
+                        </select>
+                    </fieldset>
+                    <fieldset class="fieldset">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Biller Account Number</legend>
+                        <input id="biller-number" type="text" class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Enter account number" />
+                    </fieldset>
+                    <fieldset class="fieldset mt-2">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Amount to Pay</legend>
+                        <input id="amount-to-pay" type="text" class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Add Amount to pay" />
+                    </fieldset>
+                    <fieldset class="fieldset mt-2">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Pin Number</legend>
+                        <input id="pin-number-for-pay-bills" type="text"
+                            class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Enter 4 digit pin number" />
+                    </fieldset>
+                    <button id="pay-bill-btn" class="btn bg-[#0874F2] text-[#fff] w-full mt-8 rounded-full">Pay
+                        Now</button>
+                </form>
+            </div>
+            <!-- pay bill ends -->
+            <!-- bonus starts -->
+            <div id="get-bonus-form" class=" px-6 py-3 hidden form-items">
+                <h2 class="font-semibold text-[1.123rem] text-[#080808] mb-2">Get Bonus</h2>
+                <form class="bg-[#fff] p-8 rounded-2xl">
+                    <fieldset class="fieldset mt-2">
+                        <legend class="fieldset-legend text-[#08080890] font-bold">Enter Bonus Coupon</legend>
+                        <input id="coupon-code" type="text" class="input rounded-full bg-[#F4F5F7] w-full border-none"
+                            placeholder="Enter coupon code" />
+                    </fieldset>
+                    <button id="bonus-btn" class="btn bg-[#0874F2] text-[#fff] w-full mt-8 rounded-full">Get
+                        Bonus</button>
+                </form>
+            </div>
+            <!-- bonus ends -->
+            <!-- latest payments starts -->
+            <div id="transactions" class=" px-6 py-3 hidden form-items">
+                <div class="flex justify-between items-center">
+                    <h2 id="transaction-title" class="font-semibold text-[1.123rem] text-[#080808] mb-2">Transactions History
+                    </h2>
+                    <p class="text-[0.875rem] text-[#08080870] cursor-pointer">View All</p>
+                </div>
+
+                <div class="transaction-container">
+                    <div class="flex justify-between items-center bg-white px-4 py-3 mt-3 rounded-xl border-2 border-[#08080830]">
+                        <div class="flex items-center">
+                            <div class="bg-[#F4F5F7] p-3 rounded-full mr-3">
+                                <img src="./assets/send1.png" alt="">
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-[#08080895] text-[1rem] cursor-pointer">${data.name}</h3>
+                                <p class="text-[#08080860] text-[0.75rem]">${data.date}</p>
+                            </div>
+                        </div>
+                        <div class="text-[#08080870] cursor-pointer">
+                            <i class="fa-solid fa-ellipsis-vertical"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- latest payments ends -->
+        </div>
+        <!-- forms ends -->
+    </main>
+
+    <!-- JavaScript added -->
+    <script src="./scripts/home.js"></script>
+</body>
+
+</html>
