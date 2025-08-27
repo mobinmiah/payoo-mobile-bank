@@ -61,7 +61,9 @@ document.getElementById("add-money-btn").addEventListener("click", function (e) 
         name: "Add Money",
         date: new Date().toLocaleTimeString()
     }
+
     transactionData.push(data)
+    console.log(transactionData)
 });
 
 // cash out functionalities
@@ -90,7 +92,9 @@ document.getElementById("cash-out-btn").addEventListener("click", function (e) {
         name: "Cash Out",
         date: new Date().toLocaleTimeString()
     }
+
     transactionData.push(data)
+    console.log(transactionData)
 });
 
 // send money functionalities
@@ -120,6 +124,7 @@ document.getElementById("send-btn").addEventListener("click", function (e) {
         name: "Send Money",
         date: new Date().toLocaleTimeString()
     }
+
     transactionData.push(data)
 });
 
@@ -151,6 +156,7 @@ document.getElementById("pay-bill-btn").addEventListener("click", function (e) {
         name: "Pay Bill",
         date: new Date().toLocaleTimeString()
     }
+
     transactionData.push(data)
 });
 
@@ -174,22 +180,38 @@ document.getElementById("bonus-btn").addEventListener("click", function (e) {
         name: "Get Bonus",
         date: new Date().toLocaleTimeString()
     }
+
     transactionData.push(data)
 });
 
 // transaction functionalities
 document.getElementById("transactions-card").addEventListener("click", function () {
-    const transactionContainer = document.getElementById("transaction-container")
+    const transactionContainer = document.getElementById("transaction-container");
+    transactionContainer.innerHTML = "";
 
     for (const data of transactionData) {
         const div = document.createElement("div")
         div.innerHTML = `
-            
+       <div class="bg-white flex justify-between items-center rounded-xl mx-1 mb-1">
+                        <div class="flex items-center">
+                            <div class="m-2 rounded-full bg-[#08080820]">
+                                <img class="mx-auot p-3" src="./assets/wallet1.png" alt="">
+                            </div>
+                            <div>
+                                <h1 class="font-semibold text-[#08080890]">${data.name}</h1>
+                                <p class="text-[.75rem] text-[#08080870]">${data.date}
+                                </p>
+                            </div>
+                        </div>
+                        <div class="text-[#08080895] cursor-pointer">
+                            <i class="fa-solid fa-ellipsis-vertical"></i>
+                        </div>
+                    </div>
         `
         transactionContainer.appendChild(div)
     }
-
 })
+
 
 // cards toggling with dynamic function
 function handleToggle(id) {

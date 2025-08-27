@@ -85,28 +85,6 @@
             </div>
             <!-- main/functionality/cards ends -->
         </div>
-        <!-- latest payments starts -->
-        <!-- <div id="transactions" class=" px-6 py-3 form-items">
-            <div class="flex justify-between items-center">
-                <h2 id="transaction-title" class="font-semibold text-[1.123rem] text-[#080808] mb-2">Latest Payment</h2>
-                <p class="text-[0.875rem] text-[#08080870] cursor-pointer">View All</p>
-            </div>
-            <div class="flex justify-between items-center bg-white px-4 py-3 mt-3 rounded-xl border-2 border-[#08080830]">
-                <div class="flex items-center">
-                    <div class="bg-[#F4F5F7] p-3 rounded-full mr-3">
-                        <img src="./assets/send1.png" alt="">
-                    </div>
-                    <div>
-                        <h3 class="font-semibold text-[#08080895] text-[1rem] cursor-pointer">Gas Bill</h3>
-                        <p class="text-[#08080860] text-[0.75rem]">Today 01:44 AM</p>
-                    </div>
-                </div>
-                <div class="text-[#08080870] cursor-pointer">
-                    <i class="fa-solid fa-ellipsis-vertical"></i>
-                </div>
-            </div>
-        </div> -->
-        <!-- latest payments ends -->
         <!-- forms starts -->
         <div id="forms">
             <!-- add money starts -->
@@ -250,32 +228,19 @@
                 </form>
             </div>
             <!-- bonus ends -->
-            <!-- latest payments starts -->
-            <div id="transactions" class=" px-6 py-3 hidden form-items">
+            <!-- transactions starts -->
+            <div id="transactions" class="form  form-items p-2 form-items">
                 <div class="flex justify-between items-center">
-                    <h2 id="transaction-title" class="font-semibold text-[1.123rem] text-[#080808] mb-2">Transactions History
-                    </h2>
-                    <p class="text-[0.875rem] text-[#08080870] cursor-pointer">View All</p>
+                    <h1 class="my-5 font-bold">Transactions</h1>
+                    <p class="text-[#08080880] cursor-pointer">View All</p>
                 </div>
+                <div id="transaction-container">
 
-                <div class="transaction-container">
-                    <div class="flex justify-between items-center bg-white px-4 py-3 mt-3 rounded-xl border-2 border-[#08080830]">
-                        <div class="flex items-center">
-                            <div class="bg-[#F4F5F7] p-3 rounded-full mr-3">
-                                <img src="./assets/send1.png" alt="">
-                            </div>
-                            <div>
-                                <h3 class="font-semibold text-[#08080895] text-[1rem] cursor-pointer">${data.name}</h3>
-                                <p class="text-[#08080860] text-[0.75rem]">${data.date}</p>
-                            </div>
-                        </div>
-                        <div class="text-[#08080870] cursor-pointer">
-                            <i class="fa-solid fa-ellipsis-vertical"></i>
-                        </div>
-                    </div>
+                    
+                    
                 </div>
             </div>
-            <!-- latest payments ends -->
+            <!-- transactions ends -->
         </div>
         <!-- forms ends -->
     </main>
