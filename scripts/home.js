@@ -53,6 +53,10 @@ document.getElementById("add-money-btn").addEventListener("click", function (e) 
         alert("Pin Number is Incorrect");
         return;
     }
+    if (addAmount <= 0) {
+        alert("This amount cannot be add")
+        return;
+    }
 
     const newBalance = currentBalance + addAmount;
     setInnerText(newBalance)
@@ -82,6 +86,10 @@ document.getElementById("cash-out-btn").addEventListener("click", function (e) {
     }
     if (userPin.length < 4 || userPin !== dummyPin) {
         alert("Pin Number is Incorrect");
+        return;
+    }
+    if (withdrawAmount <= 0 || withdrawAmount > currentBalance) {
+        alert("invalid amount");
         return;
     }
 
